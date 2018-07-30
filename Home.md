@@ -21,16 +21,16 @@ NOTE: There is no deadline for this assignment. Proceed at your own pace.
 Third-Party Libraries
 You can use whatever code or 3rd party libraries you desire.  Here are some possible libraries you may want to use:
 
-**Retrofit, OkHTTP**
-**GSON, Moshi**
-**Picasso, Glide**
+* Retrofit, OkHTTP
+* GSON, Moshi
+* Picasso, Glide
 
 **Suggested Weather Services APIs**
 You can use any weather services API you like. Here are some possible weather services API you may want to use:
 
-Weather Underground: http://www.wunderground.com/weather/api/
-Dark Sky: https://developer.forecast.io/docs
-Open Weather Map: http://openweathermap.org/api
+* [Weather Underground](http://www.wunderground.com/weather/api/)
+* [Dark Sky](https://developer.forecast.io/docs)
+* [Open Weather Map](http://openweathermap.org/api)
 
 **Evaluation**
 We will be evaluating your app against a few criteria:
