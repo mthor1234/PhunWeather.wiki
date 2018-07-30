@@ -1,8 +1,7 @@
-**Welcome to the PhunWeather wiki!**
-
-
 ![](https://2hbc6o2wz3pg6vt5d48le2j1-wpengine.netdna-ssl.com/wp-content/uploads/2017/04/phunware.png)
 
+
+**Welcome to the PhunWeather wiki!**
 
 
 # **Interview Project Assignment (Android)**
